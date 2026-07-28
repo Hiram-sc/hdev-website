@@ -650,6 +650,10 @@ footer {
     background-color: #EDF2F0;
 }
 
+.banner-private-crm {
+    background-color: rgb(32, 47, 73);
+}
+
 .banner-default {
     background-color: var(--color-secondary);
 }
@@ -658,6 +662,41 @@ footer {
 
 .title-drajanaina {
     color: #5E6B67;
+}
+
+.title-private-crm {
+    color: rgb(32, 47, 73);
+}
+
+/* Status Devlopment */
+
+.tag {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag-devlopment {
+    font-size: 14px;
+    font-weight: 600;
+    color: #8a5b00;
+    background: #fff7d6;
+    border: 1px solid #f3d26b;
+    padding: 8px;
+    border-radius: 999px;
+    animation: status 2s ease-in-out infinite;
+}
+
+@keyframes status {
+    0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 10px rgba(243,210,107,.4);
+    }
+    
+    50% {
+        opacity: .65;
+        box-shadow: 0 0 0 rgba(243,210,107,.2);
+    }
 }
 
 /* Media Queries */

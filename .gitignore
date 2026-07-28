@@ -4,3 +4,6 @@ Thumbs.db
 
 # Editor
 .vscode/
+
+# Vercel
+.vercel
